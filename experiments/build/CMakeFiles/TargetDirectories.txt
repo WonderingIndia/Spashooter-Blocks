@@ -1,0 +1,3 @@
+C:/Users/user/Downloads/experiments/build/CMakeFiles/SpaceShooter.dir
+C:/Users/user/Downloads/experiments/build/CMakeFiles/edit_cache.dir
+C:/Users/user/Downloads/experiments/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+ "C:/SFML-3.0.2/lib/sfml-graphics-d.lib" "C:/SFML-3.0.2/lib/sfml-audio-d.lib" "C:/SFML-3.0.2/lib/sfml-window-d.lib" "C:/SFML-3.0.2/lib/sfml-system-d.lib" -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

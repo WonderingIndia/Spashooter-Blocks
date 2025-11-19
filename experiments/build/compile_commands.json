@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/user/Downloads/experiments/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\SpaceShooter.dir\\SpaceShooter.cpp.obj -c C:\\Users\\user\\Downloads\\experiments\\SpaceShooter.cpp",
+  "file": "C:\\Users\\user\\Downloads\\experiments\\SpaceShooter.cpp",
+  "output": "CMakeFiles\\SpaceShooter.dir\\SpaceShooter.cpp.obj"
+}
+]
